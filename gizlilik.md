@@ -6,7 +6,7 @@
 
 ## Gizlilik Politikası
 
-**Sürüm:** 1.1 · **Yürürlük:** 12 Kasım 2026
+**Sürüm:** 1.2 · **Yürürlük:** 27 Kasım 2026
 **İletişim:** support@hb4.aleeas.com
 
 ### Özet
@@ -26,14 +26,14 @@ Soruların ve taleplerin için bana yazabilirsin: **support@hb4.aleeas.com**
 
 Uygulamanın sakladığı her şey telefonunun kendi uygulama alanındadır.
 
-**Çekirdekler ve aday listesi:** girdiğin bilgiler (ad, kavurucu, menşe, işlem, kavurma, kavurma
+**Çekirdekler ve istek listesi:** girdiğin bilgiler (ad, kavurucu, menşe, işlem, kavurma, kavurma
 tarihi, fiyat, paket ağırlığı, kalan miktar, notlar), eklediysen paketin fotoğrafı ve bir
 tarayıcıdan paylaştığın mağaza sayfasının adresi.
 
 **Demlemeler:** tarih ve saat, yöntem, kullandığın ekipman, öğütüm, kahve ve su miktarları,
-tarif, süre, maliyet, tadım puanları, tatlar ve notlar.
+süt miktarı, tarif, süre, maliyet, tadım puanları, tatlar ve notlar.
 
-**Ekipman:** değirmen, makine, filtre ve demleyicilerinin adları, ayarları ve eklediysen
+**Ekipman:** değirmen, makine, filtre ve demleyicilerin adları, ayarları ve eklediysen
 fotoğrafları.
 
 **Ayarlar:** dil, para birimi, demleme tercihleri, bildirim ve hatırlatma tercihleri, otomatik
@@ -48,21 +48,21 @@ Fotoğrafı telefonunun kamera uygulaması çeker ya da Android'in fotoğraf se�
 seçersin; uygulama yalnızca seçtiğin fotoğrafı alır, küçültülmüş bir kopyasını kendi alanında
 saklar. Uygulamanın kamera ya da galeri izni yoktur.
 
-Bir tarayıcıdan paylaştığın mağaza sayfasının yalnızca adresi saklanır. Rehber'deki kaynaklara ve
+Bir tarayıcıdan paylaştığın mağaza sayfasının yalnızca adresi saklanır. Rehber bölümündeki kaynaklara ve
 mağaza bağlantılarına dokunduğunda sayfa tarayıcında açılır; o andan sonrası tarayıcının ve o
 sitenin kendi gizlilik kurallarına bağlıdır. Uygulama kendisi hiçbir siteye bağlanmaz.
 
 ### Reklam, analitik ve izleme
 
 Yoktur. Kahvela'da reklam ağı, analitik, çökme telemetrisi ve çapraz uygulama izleme bulunmaz.
-Reklam kimliğin okunmaz. Uygulamada üçüncü taraf bir veri toplama kütüphanesi paketlenmemiştir.
+Reklam kimliğin okunmaz. Uygulamada veri toplayan bir üçüncü taraf kütüphanesi yoktur.
 
 ### İzinler
 
 Uygulama `INTERNET` izni **istemez.** Bu izin olmadan uygulama kendi başına ağ üzerinden hiçbir
 veri gönderemez.
 
-İstenen izinler: demleme sayacının kilit ekranındaki bildirimi, süre dolunca uyarısı ve "tekrar
+İstenen izinler: demleme sayacının kilit ekranındaki bildirimi, süre dolunca gelen uyarı ve "tekrar
 tat" hatırlatması için `POST_NOTIFICATIONS`; uyarının tam zamanında gelmesi için
 `SCHEDULE_EXACT_ALARM` (Android ayarlarından sen açarsın); Android 16'da sayacın canlı bildirim
 olarak görünmesi için `POST_PROMOTED_NOTIFICATIONS`; titreşim için `VIBRATE`; bekleyen soğuk
@@ -73,7 +73,7 @@ erişimi vermez.
 
 ### Verinin telefondan çıkabileceği durumlar
 
-**1. Yedek dosyası.** Ayarlar'daki Yedek sayfasından kayıtlarını, ayarlarını ve fotoğraflarını
+**1. Yedek dosyası.** Ayarlar ekranındaki Yedek sayfasından kayıtlarını, ayarlarını ve fotoğraflarını
 tek bir dosyaya yazarsın. Dosyanın nereye gideceğini sen seçersin: telefondaki bir klasör,
 Google Drive gibi bir hizmet ya da paylaşım ekranından seçtiğin bir uygulama (WhatsApp, e-posta).
 Otomatik yedeği açarsan uygulama günde en çok bir kez, seçtiğin klasöre bir yedek yazar ve
@@ -91,7 +91,7 @@ ayarlarını ve fotoğraflarını taşıyabilir. Aktarımı sen başlatırsın, 
 
 **Hata kaydı.** Uygulamada bir hata olursa hatanın türü, zamanı ve uygulamanın sürümü telefonunda
 küçük bir kayda yazılır. Yazdıkların bu kayda girmez. Kayıt telefonundan kendiliğinden çıkmaz;
-yalnızca sen paylaşırsan ya da geri bildirim e-postasına eklersen gider. Ayarlar'dan görebilir ve
+yalnızca sen paylaşırsan ya da geri bildirim e-postasına eklersen gider. Ayarlar ekranından görebilir ve
 silebilirsin.
 
 ### Saklama süresi ve silme
@@ -120,7 +120,7 @@ davranışını değiştiren bir güncelleme yayımlanırsa politika aynı sür�
 
 ## Privacy Policy
 
-**Version:** 1.1 · **Effective:** 12 November 2026
+**Version:** 1.2 · **Effective:** 27 November 2026
 **Contact:** support@hb4.aleeas.com
 
 ### Summary
@@ -145,7 +145,7 @@ price, pack weight, amount left, notes), a photo of the pack if you add one, and
 shop page you share from a browser.
 
 **Brews:** date and time, method, the equipment you used, grind, amounts of coffee and water,
-recipe, time, cost, taste ratings, flavors and notes.
+milk amount, recipe, time, cost, taste ratings, flavors and notes.
 
 **Equipment:** the names and settings of your grinders, machines, filters and brewers, and photos
 if you add them.
