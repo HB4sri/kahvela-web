@@ -6,14 +6,14 @@
 
 ## Gizlilik Politikası
 
-**Sürüm:** 1.2 · **Yürürlük:** 27 Kasım 2026
+**Sürüm:** 1.3 · **Yürürlük:** 10 Aralık 2026
 **İletişim:** support@hb4.aleeas.com
 
 ### Özet
 
 Kahvela'nın sunucusu yok, hesap istemiyor ve internet izni bile yok. Kayıtların telefonunda
-saklanır. Telefondan çıkmasının yalnızca üç yolu vardır: senin aldığın yedek dosyası, telefonunun
-Google yedeği ve telefon değiştirme.
+saklanır. Telefondan çıkmasının yalnızca dört yolu vardır: senin aldığın yedek dosyası, telefonunun
+Google yedeği, telefon değiştirme ve senin paylaştığın bir çekirdek ya da aday.
 
 Bu politika, Kahvela (paket adı `com.hb4sri.coffee`) Android uygulaması için geçerlidir.
 
@@ -28,7 +28,7 @@ Uygulamanın sakladığı her şey telefonunun kendi uygulama alanındadır.
 
 **Çekirdekler ve istek listesi:** girdiğin bilgiler (ad, kavurucu, menşe, işlem, kavurma, kavurma
 tarihi, fiyat, paket ağırlığı, kalan miktar, notlar), eklediysen paketin fotoğrafı ve bir
-tarayıcıdan paylaştığın mağaza sayfasının adresi.
+tarayıcıdan ya da başka bir uygulamadan paylaştığın mağaza sayfasının adresi.
 
 **Demlemeler:** tarih ve saat, yöntem, kullandığın ekipman, öğütüm, kahve ve su miktarları,
 süt miktarı, tarif, süre, maliyet, tadım puanları, tatlar ve notlar.
@@ -46,11 +46,29 @@ reklam kimliğin. Bunların hiçbiri istenmez ve saklanmaz.
 
 Fotoğrafı telefonunun kamera uygulaması çeker ya da Android'in fotoğraf seçicisinden sen
 seçersin; uygulama yalnızca seçtiğin fotoğrafı alır, küçültülmüş bir kopyasını kendi alanında
-saklar. Uygulamanın kamera ya da galeri izni yoktur.
+saklar. Galeri gibi başka bir uygulamadan Kahvela'ya bir fotoğraf paylaştığında da uygulama
+yalnızca o fotoğrafı alır ve küçültülmüş bir kopyasını geçici olarak tutar. Kopyayı bir çekirdeğe
+ekleyip kaydedersen saklar, vazgeçersen siler. Uygulamanın kamera ya da galeri izni yoktur.
 
-Bir tarayıcıdan paylaştığın mağaza sayfasının yalnızca adresi saklanır. Rehber bölümündeki kaynaklara ve
+Uygulama bu kopyaları fotoğrafı yeniden çizerek yazar. Kopyada fotoğrafın çekildiği yer gibi ek
+bilgiler (EXIF) bulunmaz. Yedekten geri yüklenen fotoğraflar ise yedekteki hâliyle açılır.
+
+Bir çekirdeği paylaşırken paket fotoğrafını eklersen fotoğraf, uygulamanın sakladığı hâliyle o
+mesajla birlikte seçtiğin uygulamaya gider.
+
+Bir tarayıcıdan ya da başka bir uygulamadan bir mağaza sayfası paylaştığında sayfanın adresi
+saklanır. Paylaşan uygulama sayfanın başlığını da gönderirse başlık ad alanına yazılır; sen
+değiştirmezsen ad olarak kaydedilir. Uygulama sayfayı açmaz, içeriğini okumaz. Rehber bölümündeki kaynaklara ve
 mağaza bağlantılarına dokunduğunda sayfa tarayıcında açılır; o andan sonrası tarayıcının ve o
 sitenin kendi gizlilik kurallarına bağlıdır. Uygulama kendisi hiçbir siteye bağlanmaz.
+
+### Pano ve sana paylaşılan mesajlar
+
+Uygulama panona kendiliğinden bakmaz. Yeni çekirdek ya da yeni aday formunda "Kodu yapıştır"
+düğmesine dokunduğunda panodaki yazıyı okur ve içinde çekirdek kodu arar. Başka bir uygulamadan Kahvela'ya
+bir mesaj paylaştığında da uygulama mesajdan yalnızca çekirdek kodunu, ilk web adresini ve varsa
+sayfanın başlığını alır. Okunan yazı saklanmaz, yalnızca formu doldurur; kayıt ancak sen Kaydet'e
+dokununca oluşur.
 
 ### Reklam, analitik ve izleme
 
@@ -89,6 +107,21 @@ yedek ayarlarından kapatabilirsin.
 **3. Telefon değiştirme.** Yeni bir telefona geçerken Android'in aktarımı uygulamanın kayıtlarını,
 ayarlarını ve fotoğraflarını taşıyabilir. Aktarımı sen başlatırsın, Android yürütür.
 
+**4. Paylaştığın çekirdek.** Bir çekirdeği ya da istek listendeki bir adayı başkasına
+gönderebilirsin. Paylaşım ekranından seçtiğin uygulamaya okunur bir mesaj gider; mesajın sonunda
+aşağıdaki bilgileri taşıyan bir kod vardır.
+
+- Çekirdekte paketin bilgileri gider: ad, kavurucu, menşe (ülke, bölge, çiftlik, çeşit, rakım),
+  işlem, kavurma, paketteki tat notları, asidite, gövde ve paket ağırlığı. Kahvenin çekirdek mi
+  çekilmiş mi olduğu ve çekilmişse öğütümü de gider.
+- Adayda bildiklerin gider: ad, kavurucu, ülke, işlem, tat notları, asidite, paket ağırlığı,
+  neden denemek istediğin ve mağaza bağlantısı.
+- Fiyat, adayın dikkat notu ve çekirdeğin paket fotoğrafı isteğe bağlıdır. Göndermeden önce
+  olanların her biri için bir anahtar görürsün. Fiyat ve dikkat notu kapalı başlar, fotoğraf açık.
+- Kişisel notun, kavurma tarihi, kalan miktar, puanların ve demlemelerin hiçbir zaman gitmez.
+
+Paylaşımı sen başlatırsın; uygulama bunları kendisi hiçbir yere göndermez.
+
 **Hata kaydı.** Uygulamada bir hata olursa hatanın türü, zamanı ve uygulamanın sürümü telefonunda
 küçük bir kayda yazılır. Yazdıkların bu kayda girmez. Kayıt telefonundan kendiliğinden çıkmaz;
 yalnızca sen paylaşırsan ya da geri bildirim e-postasına eklersen gider. Ayarlar ekranından görebilir ve
@@ -120,14 +153,14 @@ davranışını değiştiren bir güncelleme yayımlanırsa politika aynı sür�
 
 ## Privacy Policy
 
-**Version:** 1.2 · **Effective:** 27 November 2026
+**Version:** 1.3 · **Effective:** 10 December 2026
 **Contact:** support@hb4.aleeas.com
 
 ### Summary
 
 Kahvela has no server, no accounts, not even the internet permission. Your records are stored on your
-phone. There are only three ways they can leave it: a backup file you make, your phone's Google
-backup, and switching phones.
+phone. There are only four ways they can leave it: a backup file you make, your phone's Google
+backup, switching phones, and a bean or candidate you share.
 
 This policy applies to the Kahvela Android app (package `com.hb4sri.coffee`).
 
@@ -142,7 +175,7 @@ Everything the app stores lives in your phone's own app storage.
 
 **Beans and the wishlist:** what you enter (name, roaster, origin, process, roast, roast date,
 price, pack weight, amount left, notes), a photo of the pack if you add one, and the address of a
-shop page you share from a browser.
+shop page you share from a browser or another app.
 
 **Brews:** date and time, method, the equipment you used, grind, amounts of coffee and water,
 milk amount, recipe, time, cost, taste ratings, flavors and notes.
@@ -159,12 +192,31 @@ None of these are requested or kept.
 ### Photos and links
 
 Your phone's camera app takes a photo, or you pick one in Android's photo picker; the app receives
-only the photo you chose and keeps a smaller copy in its own storage. The app has no camera or
-gallery permission.
+only the photo you chose and keeps a smaller copy in its own storage. When you share a photo to
+Kahvela from another app, such as your gallery, the app likewise receives only that photo and
+holds a smaller copy for the moment. It keeps the copy if you add it to a bean and save, and
+deletes it if you don't. The app
+has no camera or gallery permission.
 
-Only the address of a shop page you share from a browser is kept. When you tap a source in the
+The app writes these copies by drawing the photo again. A copy carries no extra details (EXIF),
+such as where the photo was taken. Photos restored from a backup open as they were in the backup.
+
+If you add the pack photo when you share a bean, the photo goes with that message to the app you
+pick, as the app keeps it.
+
+When you share a shop page from a browser or another app, its address is kept. If that app
+also sends the page's title, the title fills in the name and is saved as the name unless you
+change it. The app never opens the page or reads what's on it. When you tap a source in the
 Guide or a shop link, the page opens in your browser; from then on the browser's and that site's
 own privacy rules apply. The app itself never connects to any site.
+
+### Clipboard and messages shared with you
+
+The app never looks at your clipboard on its own. When you tap Paste code on a new bean or a new
+candidate, it reads the text on the clipboard and looks for a bean code in it. When you share a
+message to Kahvela from another app, the app takes only the bean code, the first web address and
+the page's title, if there is one. What it reads is not kept; it only fills in the form, and
+nothing is saved until you tap Save.
 
 ### Ads, analytics and tracking
 
@@ -203,6 +255,21 @@ in your phone's backup settings.
 **3. Switching phones.** When you move to a new phone, Android's transfer can carry the app's
 records, settings and photos. You and the operating system start this.
 
+**4. A bean you share.** You can send a bean, or a candidate on your wishlist, to someone else. A
+message you can read goes to the app you pick in the share sheet; at its end is a code that
+carries the details below.
+
+- For a bean, what is on the pack goes: name, roaster, origin (country, region, farm, variety,
+  altitude), process, roast, the pack's tasting notes, acidity, body, and pack weight. Whether it
+  is whole bean or ground goes too, with the grind if ground.
+- For a candidate, what you know goes: name, roaster, country, process, tasting notes, acidity,
+  pack weight, why you want to try it, and its shop link.
+- The price, a candidate's caution note and a bean's pack photo are optional. Before you send,
+  you see a switch for each one there is: the price and the caution note start off, the photo on.
+- Your own note, the roast date, the amount left, your ratings, and your brews never go.
+
+You start each share; the app sends none of this anywhere on its own.
+
 **Error log.** If the app runs into an error, the error's type, time and the app's version are
 written to a small log on your phone. Nothing you wrote goes into it. The log does not leave your
 phone on its own; it goes only if you share it or add it to a feedback email. You can see and delete
@@ -224,7 +291,7 @@ The app is not directed at children and does not ask for anyone's age.
 ### Changes to this policy
 
 If this policy changes, the version number and effective date on this page are updated. If an app
-update changes data behaviour, the policy is updated in the same release.
+update changes data behavior, the policy is updated in the same release.
 
 ### Contact
 
