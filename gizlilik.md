@@ -6,7 +6,7 @@
 
 ## Gizlilik Politikası
 
-**Sürüm:** 1.3 · **Yürürlük:** 10 Aralık 2026
+**Sürüm:** 1.4 · **Yürürlük:** 30 Aralık 2026
 **İletişim:** support@hb4.aleeas.com
 
 ### Özet
@@ -27,17 +27,20 @@ Soruların ve taleplerin için bana yazabilirsin: **support@hb4.aleeas.com**
 Uygulamanın sakladığı her şey telefonunun kendi uygulama alanındadır.
 
 **Çekirdekler ve istek listesi:** girdiğin bilgiler (ad, kavurucu, menşe, işlem, kavurma, kavurma
-tarihi, fiyat, paket ağırlığı, kalan miktar, notlar), eklediysen paketin fotoğrafı ve bir
-tarayıcıdan ya da başka bir uygulamadan paylaştığın mağaza sayfasının adresi.
+tarihi, fiyat, paket ağırlığı, kalan miktar, paketi açtığın gün, kahveyi kendin öğütüp öğütmediğin,
+notlar), eklediysen paketin fotoğrafı ve bir tarayıcıdan ya da başka bir uygulamadan paylaştığın
+mağaza sayfasının adresi.
 
-**Demlemeler:** tarih ve saat, yöntem, kullandığın ekipman, öğütüm, kahve ve su miktarları,
-süt miktarı, tarif, süre, maliyet, tadım puanları, tatlar ve notlar.
+**Demlemeler:** tarih ve saat, yöntem, kullandığın ekipman, su ve filtre kâğıdı, öğütüm, kahve ve su
+miktarları, süt miktarı, eklediğin öteki şeyler (şeker, karbonat, tuz), tarif, süre, demlemenin nasıl
+geçtiği, maliyet, tadım puanları, tatlar, önerinin sorularına verdiğin cevaplar ve notlar.
 
 **Ekipman:** değirmen, makine, filtre ve demleyicilerin adları, ayarları ve eklediysen
-fotoğrafları.
+fotoğrafları; kullandığın suların adları; değirmeninin sıfır kayıtları (kadrandaki sayı ve değirmeni
+söktüğün gün).
 
-**Ayarlar:** dil, para birimi, demleme tercihleri, bildirim ve hatırlatma tercihleri, otomatik
-yedek için seçtiğin klasör.
+**Ayarlar:** dil, para birimi, demleme ve öneri tercihleri, bildirim ve hatırlatma tercihleri,
+otomatik yedek için seçtiğin klasör.
 
 **Saklanmayanlar:** adın, e-posta adresin, telefon numaran, konumun, cihaz kimliğin ve
 reklam kimliğin. Bunların hiçbiri istenmez ve saklanmaz.
@@ -153,7 +156,7 @@ davranışını değiştiren bir güncelleme yayımlanırsa politika aynı sür�
 
 ## Privacy Policy
 
-**Version:** 1.3 · **Effective:** 10 December 2026
+**Version:** 1.4 · **Effective:** 30 December 2026
 **Contact:** support@hb4.aleeas.com
 
 ### Summary
@@ -174,17 +177,20 @@ questions and requests, you can write to me: **support@hb4.aleeas.com**
 Everything the app stores lives in your phone's own app storage.
 
 **Beans and the wishlist:** what you enter (name, roaster, origin, process, roast, roast date,
-price, pack weight, amount left, notes), a photo of the pack if you add one, and the address of a
-shop page you share from a browser or another app.
+price, pack weight, amount left, the day you opened the pack, whether you grind the coffee yourself,
+notes), a photo of the pack if you add one, and the address of a shop page you share from a browser
+or another app.
 
-**Brews:** date and time, method, the equipment you used, grind, amounts of coffee and water,
-milk amount, recipe, time, cost, taste ratings, flavors and notes.
+**Brews:** date and time, method, the equipment, water and filter paper you used, grind, amounts of
+coffee and water, milk amount, anything else you added (sugar, baking soda, salt), recipe, time, how
+the brew went, cost, taste ratings, flavors, your answers to the suggestion's questions, and notes.
 
 **Equipment:** the names and settings of your grinders, machines, filters and brewers, and photos
-if you add them.
+if you add them; the names of the waters you use; your grinder's zero records (the number on the
+dial and the day you took the grinder apart).
 
-**Settings:** language, currency, brewing preferences, notification and reminder preferences, the
-folder you chose for automatic backups.
+**Settings:** language, currency, brewing and suggestion preferences, notification and reminder
+preferences, the folder you chose for automatic backups.
 
 **Not stored:** your name, email address, phone number, location, device ID or advertising ID.
 None of these are requested or kept.
